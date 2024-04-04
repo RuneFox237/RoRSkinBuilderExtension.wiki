@@ -36,5 +36,5 @@ When you are done creating and adding all the extensions you want to add to the 
 
 You can hit build at this step but there will likely be errors in console as you likely haven't fully set up and built the Extensions that you just added. The best course of action to minimize unnecessary errors clogging up the console is to wait until you've set up all the child extensions and then build all of them at once including the main skin builder extension (I'm working on setting it up so all you have to do is hit build on the main Extension, but that is still a WIP). 
 
-**## Known Issues:**
+## **Known Issues:**
 * Skin definitions that start with a lower case letter will generate Extension code with an incorrect function name for interfacing with KEB's Skinbuilder's generated code resulting in an error. To resolve this, just make sure that your Skin Definitions don't start with a lower case letter
